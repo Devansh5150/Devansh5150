@@ -1,68 +1,63 @@
-<div align="center">
-  <img src="./desi-hacker-banner.png" alt="Devansh Datta: AI Engineer, Builder, Founder" width="100%" />
+<img src="./desi-hacker-banner.png" alt="Devansh Datta: AI Engineer, Builder, Founder" width="100%" />
 
-  <br /><br />
+---
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D9A441&center=true&vCenter=true&width=650&lines=%24+whoami;AI+engineer+%7C+builder+%7C+founder;Building+Tatvam+%F0%9F%AA%B7;Voice+agents+for+Bharat" alt="AI engineer, builder, founder. Building Tatvam. Voice agents for Bharat." />
+<h1 align="center">Namaste 🙏 I'm Devansh</h1>
 
-  <br />
+---
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7A1F1F?style=for-the-badge&logo=vercel&logoColor=F5D9A0)](https://devanshdatta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F1F?style=for-the-badge&logo=linkedin&logoColor=F5D9A0)](https://www.linkedin.com/in/devansh-datta-941094321/)
-[![Email](https://img.shields.io/badge/Email-7A1F1F?style=for-the-badge&logo=gmail&logoColor=F5D9A0)](mailto:work.devansh.datta@gmail.com)
-
-**🎓 B.Tech (AI/ML), IILM University, Gurugram  ·  🪷 Founder, [Tatvam](https://tatvambot.vercel.app/)**
-
-<img src="./assets/divider.jpg" alt="Code is my craft. Curiosity is my compass." width="100%" />
-
-<h2><code>~/projects</code></h2>
+## 🪷 Know About Me
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://tatvambot.vercel.app/"><img src="./assets/tatvam.jpg" alt="Tatvam" width="100%" /></a>
-      <h3>🪷 Tatvam</h3>
-      <p>Self-reflection space connecting Indian scriptures with conversational and voice AI</p>
-      <p><code>Next.js</code> <code>Supabase</code> <code>LLMs</code> <code>LoRA</code></p>
-      <p><a href="https://tatvambot.vercel.app/"><b>Try it →</b></a></p>
+    <td width="35%" align="center">
+      <img src="./assets/coder.jpg" alt="Royal coder, thinking" width="100%" />
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/ned.jpg" alt="NED" width="100%" />
-      <h3>⌘ NED</h3>
-      <p>Voice-first desktop assistant that brings personal workflows and AI into one workspace</p>
-      <p><code>Tauri</code> <code>React</code> <code>FastAPI</code> <code>SQLite</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/beejmantra.jpg" alt="BeejMantra" width="100%" />
-      <h3>🌱 BeejMantra</h3>
-      <p>Multilingual farming platform with voice help, crop-disease diagnosis and verifiable Fasal Certificates</p>
-      <p><code>Computer Vision</code> <code>Voice</code> <code>Blockchain</code></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/finova.jpg" alt="FINOVA" width="100%" />
-      <h3>📊 FINOVA</h3>
-      <p>Business operations platform that helps MSMEs run everyday workflows</p>
-      <p><code>Automation</code> <code>Applied AI</code></p>
+    <td width="65%">
+      <p><b>Hey there! I'm Devansh.</b></p>
+      <p>AI engineer, founder of <a href="https://tatvambot.vercel.app/">Tatvam</a>, and B.Tech (AI/ML) student at IILM University, Gurugram.</p>
+      <p>By day I study ML systems and automata. By night I teach machines to talk, listen and occasionally behave.</p>
+      <p>I like building things that feel made for Bharat: voice first, multilingual and useful.</p>
+      <p><b>⚙️ Tech Stack</b></p>
+      <img src="https://skillicons.dev/icons?i=py,c,js,nextjs,react,fastapi,tailwind,pytorch,sklearn,docker,firebase,tauri&perline=6" alt="Python, C, JavaScript, Next.js, React, FastAPI, Tailwind CSS, PyTorch, Scikit-learn, Docker, Firebase, Tauri" />
     </td>
   </tr>
 </table>
 
-<h2><code>$ tech_stack</code></h2>
+## 🚀 Top Projects (built so I can think less and ship more)
 
-<img src="https://skillicons.dev/icons?i=py,c,js,nextjs,react,fastapi,tailwind,pytorch,sklearn,docker,firebase,tauri&perline=6" alt="Python, C, JavaScript, Next.js, React, FastAPI, Tailwind CSS, PyTorch, Scikit-learn, Docker, Firebase, Tauri" />
+<table>
+  <tr>
+    <td width="72%">
+      <ul>
+        <li><a href="https://tatvambot.vercel.app/"><b>TATVAM</b></a>: ancient scriptures meet conversational AI, for when your mind has too many tabs open.</li>
+        <li><b>NED</b>: a voice-first desktop assistant, because clicking is so last century.</li>
+        <li><b>BEEJMANTRA</b>: crop-disease diagnosis and voice help for farmers, in their own language.</li>
+        <li><b>FINOVA</b>: a business OS for MSMEs, so the paperwork stops running the shop.</li>
+      </ul>
+    </td>
+    <td width="28%" align="center">
+      <img src="./assets/peacock.jpg" alt="Peacock" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<h2><code>$ system_status</code></h2>
+## 🤝 Connect
 
-| 🔨 Building | 📖 Learning | 🔬 Exploring |
-| :---: | :---: | :---: |
-| Tatvam 2.0 · NED · FINOVA | ML systems · Automata · Product ops | Agentic AI · Voice OS · Bharat tech |
+<p align="center">
+  <a href="https://github.com/Devansh5150"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/devansh-datta-941094321/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/DattaDevan76120"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://devanshdatta.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-7A1F1F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:work.devansh.datta@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
-<br />
+> My models hallucinate. My deadlines do not.
+>
+> Every "quick fix" I push is a letter to future me, who will read it at 2 AM and ask who allowed this.
 
-<img src="https://raw.githubusercontent.com/Devansh5150/Devansh5150/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph snake animation" width="100%" />
+## 📈 Contribution
 
-<img src="./assets/footer.jpg" alt="Palace and peacocks" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devansh5150&theme=github-compact&hide_border=false&area=true" alt="Devansh's contribution graph" width="100%" />
 
-</div>
+<img src="./assets/divider.jpg" alt="Code is my craft. Curiosity is my compass." width="100%" />

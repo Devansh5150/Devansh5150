@@ -1,63 +1,36 @@
-<img src="./desi-hacker-banner.png" alt="Devansh Datta: AI Engineer, Builder, Founder" width="100%" />
-
----
-
-<h1 align="center">Namaste 🙏 I'm Devansh</h1>
-
----
-
-## 🪷 Know About Me
-
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <img src="./assets/coder.jpg" alt="Royal coder, thinking" width="100%" />
-    </td>
-    <td width="65%">
-      <p><b>Hey there! I'm Devansh.</b></p>
-      <p>AI engineer, founder of <a href="https://tatvambot.vercel.app/">Tatvam</a>, and B.Tech (AI/ML) student at IILM University, Gurugram.</p>
-      <p>By day I study ML systems and automata. By night I teach machines to talk, listen and occasionally behave.</p>
-      <p>I like building things that feel made for Bharat: voice first, multilingual and useful.</p>
-      <p><b>⚙️ Tech Stack</b></p>
-      <img src="https://skillicons.dev/icons?i=py,c,js,nextjs,react,fastapi,tailwind,pytorch,sklearn,docker,firebase,tauri&perline=6" alt="Python, C, JavaScript, Next.js, React, FastAPI, Tailwind CSS, PyTorch, Scikit-learn, Docker, Firebase, Tauri" />
-    </td>
-  </tr>
-</table>
-
-## 🚀 Top Projects (built so I can think less and ship more)
-
-<table>
-  <tr>
-    <td width="72%">
-      <ul>
-        <li><a href="https://tatvambot.vercel.app/"><b>TATVAM</b></a>: ancient scriptures meet conversational AI, for when your mind has too many tabs open.</li>
-        <li><b>NED</b>: a voice-first desktop assistant, because clicking is so last century.</li>
-        <li><b>BEEJMANTRA</b>: crop-disease diagnosis and voice help for farmers, in their own language.</li>
-        <li><b>FINOVA</b>: a business OS for MSMEs, so the paperwork stops running the shop.</li>
-      </ul>
-    </td>
-    <td width="28%" align="center">
-      <img src="./assets/peacock.jpg" alt="Peacock" width="100%" />
-    </td>
-  </tr>
-</table>
-
-## 🤝 Connect
-
-<p align="center">
-  <a href="https://github.com/Devansh5150"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/devansh-datta-941094321/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://x.com/DattaDevan76120"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://devanshdatta.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-7A1F1F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:work.devansh.datta@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
-> My models hallucinate. My deadlines do not.
->
-> Every "quick fix" I push is a letter to future me, who will read it at 2 AM and ask who allowed this.
-
-## 📈 Contribution
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devansh5150&theme=github-compact&hide_border=false&area=true" alt="Devansh's contribution graph" width="100%" />
-
-<img src="./assets/divider.jpg" alt="Code is my craft. Curiosity is my compass." width="100%" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360">
+<style>
+text{font-family:Consolas,Menlo,monospace;font-size:18px}.c{fill:#7ee787}.t{fill:#f5e6c8}.g{fill:#e8b04b}
+.type{transform-origin:left;transform:scaleX(0);animation:type 1s steps(40) forwards}@keyframes type{to{transform:scaleX(1)}}
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.spin{transform-origin:770px 190px;animation:spin 40s linear infinite}.rev{animation:spin 28s linear infinite reverse}@keyframes spin{to{transform:rotate(360deg)}}
+.edge{stroke-dasharray:14 10;animation:march 2s linear infinite}@keyframes march{to{stroke-dashoffset:-48}}
+.glow{animation:glow 3s ease-in-out infinite}@keyframes glow{50%{opacity:.45}}
+</style>
+<rect width="900" height="360" rx="16" fill="#160b0d"/>
+<rect class="edge" x="6" y="6" width="888" height="348" rx="12" fill="none" stroke="#e8b04b" stroke-width="2"/>
+<circle cx="32" cy="32" r="6" fill="#ff5f56"/><circle cx="52" cy="32" r="6" fill="#ffbd2e"/><circle cx="72" cy="32" r="6" fill="#27c93f"/>
+<text class="g glow" x="450" y="38" text-anchor="middle">॥ ज्ञानं परमं बलम् ॥</text>
+<g class="spin" fill="none" stroke="#e8b04b" stroke-width="1.3" opacity=".8">
+<g id="p"><ellipse cx="770" cy="118" rx="9" ry="26" transform="rotate(0 770 190)"/><ellipse cx="770" cy="118" rx="9" ry="26" transform="rotate(22.5 770 190)"/><ellipse cx="770" cy="118" rx="9" ry="26" transform="rotate(45 770 190)"/><ellipse cx="770" cy="118" rx="9" ry="26" transform="rotate(67.5 770 190)"/></g>
+<use href="#p" transform="rotate(90 770 190)"/><use href="#p" transform="rotate(180 770 190)"/><use href="#p" transform="rotate(270 770 190)"/>
+<circle cx="770" cy="190" r="104" stroke-dasharray="2 7"/></g>
+<g class="spin rev" fill="none" stroke="#e8b04b" stroke-width="1.3" opacity=".8">
+<g id="q"><ellipse cx="770" cy="150" rx="8" ry="18" transform="rotate(0 770 190)"/><ellipse cx="770" cy="150" rx="8" ry="18" transform="rotate(36 770 190)"/><ellipse cx="770" cy="150" rx="8" ry="18" transform="rotate(72 770 190)"/><ellipse cx="770" cy="150" rx="8" ry="18" transform="rotate(108 770 190)"/><ellipse cx="770" cy="150" rx="8" ry="18" transform="rotate(144 770 190)"/></g>
+<use href="#q" transform="rotate(180 770 190)"/>
+<circle cx="770" cy="190" r="64" stroke-dasharray="2 7"/></g>
+<text class="g glow" x="770" y="196" text-anchor="middle">&lt;/&gt;</text>
+<clipPath id="l0"><rect class="type" x="32" y="72" width="600" height="28" style="animation-delay:0s"/></clipPath>
+<text class="c" x="32" y="92" clip-path="url(#l0)">$ whoami</text>
+<clipPath id="l1"><rect class="type" x="32" y="110" width="600" height="28" style="animation-delay:1.1s"/></clipPath>
+<text class="t" x="32" y="130" clip-path="url(#l1)">&gt; Devansh Datta · AI engineer · builder · founder</text>
+<clipPath id="l2"><rect class="type" x="32" y="156" width="600" height="28" style="animation-delay:2.2s"/></clipPath>
+<text class="c" x="32" y="176" clip-path="url(#l2)">$ ls ~/projects</text>
+<clipPath id="l3"><rect class="type" x="32" y="194" width="600" height="28" style="animation-delay:3.3s"/></clipPath>
+<text class="g" x="32" y="214" clip-path="url(#l3)">&gt; tatvam/ · ned/ · beejmantra/ · finova/</text>
+<clipPath id="l4"><rect class="type" x="32" y="240" width="600" height="28" style="animation-delay:4.4s"/></clipPath>
+<text class="c" x="32" y="260" clip-path="url(#l4)">$ cat status.log</text>
+<clipPath id="l5"><rect class="type" x="32" y="278" width="600" height="28" style="animation-delay:5.5s"/></clipPath>
+<text class="t" x="32" y="298" clip-path="url(#l5)">&gt; building: Tatvam 2.0 | exploring: agentic + voice AI</text>
+<rect class="cur" x="32" y="316" width="11" height="20" fill="#7ee787"/>
+</svg>

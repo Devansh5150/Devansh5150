@@ -73,7 +73,7 @@ def render(d, user, placeholder=False):
         y = 104 + i * 28
         pct = v / tot * 100
         c = cols[i % len(cols)]
-        body.append(f'<text x="500" y="{y}" fill="{TX}">{e(k[:11]).ljust(11)}</text>'
+        body.append(f'<text x="500" y="{y}" fill="{TX}">{e(k.replace("Jupyter Notebook", "Jupyter")[:11]).ljust(11)}</text>'
                     f'<rect x="602" y="{y - 12}" width="150" height="14" rx="3" fill="{EDGE}"/>'
                     f'<rect class="g" style="animation-delay:{i * .1:.1f}s" x="602" y="{y - 12}" width="{pct / 100 * 150:.0f}" height="14" rx="3" fill="{c}"/>'
                     f'<text x="764" y="{y}" fill="{DIM}">{pct:.1f}%</text>')

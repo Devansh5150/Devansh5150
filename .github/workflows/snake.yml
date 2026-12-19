@@ -20,7 +20,7 @@ jobs:
           github_user_name: Devansh5150
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=e8b04b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=5af78e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

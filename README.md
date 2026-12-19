@@ -15,15 +15,29 @@
 <br/>
 
 ```console
-devansh@bharat:~$ ls -l projects/
+devansh@bharat:~$ ls projects/
 ```
 
-| | project | what it is | stack |
-| :-: | :-- | :-- | :-- |
-| 🪷 | **[tatvam](https://tatvambot.vercel.app)** | Spiritual reflection engine. Indian scriptures meet conversational AI and voice. | `next.js` `supabase` `llms` |
-| ⌘ | **ned** | Personal AI operating system. A voice-first desktop assistant for your workflows. | `tauri` `react` `fastapi` `sqlite` |
-| 🌱 | **beejmantra** | AI for agriculture. Voice help, crop-disease diagnosis, verifiable Fasal Certificates. | `ai` `cv` `voice` `blockchain` |
-| 📊 | **finova** | Business OS for MSMEs. Everyday workflows with less friction. | `workflows` `automation` `ai` |
+<table>
+<tr>
+<td width="50%"><a href="https://tatvambot.vercel.app"><img src="assets/cards/tatvam.svg" alt="tatvam: spiritual reflection engine" width="100%" /></a></td>
+<td width="50%"><img src="assets/cards/ned.svg" alt="ned: personal AI operating system" width="100%" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cards/beejmantra.svg" alt="beejmantra: AI for agriculture" width="100%" /></td>
+<td width="50%"><img src="assets/cards/finova.svg" alt="finova: business OS for MSMEs" width="100%" /></td>
+</tr>
+</table>
+
+```console
+devansh@bharat:~$ htop --github
+```
+
+<div align="center">
+
+<img src="assets/stats.svg" alt="Live GitHub stats: repos, stars, followers, commits, streak and top languages" width="100%" />
+
+</div>
 
 ```console
 devansh@bharat:~$ git log --graph --since="this year"

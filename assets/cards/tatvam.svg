@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 196" width="420" height="196" role="img" aria-label="tatvam: Spiritual reflection engine">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150" role="img" aria-label="tatvam: ai-powered spiritual reflection engine">
 <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6ac1"/><stop offset="1" stop-color="#ff6ac1" stop-opacity="0.15"/></linearGradient>
 <radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff6ac1" stop-opacity="0.16"/><stop offset="1" stop-color="#ff6ac1" stop-opacity="0"/></radialGradient></defs>
-<style>text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}</style>
-<rect x="0.5" y="0.5" width="419" height="195" rx="14" fill="#0b0f14"/>
-<rect width="420" height="196" rx="14" fill="url(#r)"/>
-<rect x="0.5" y="0.5" width="419" height="195" rx="14" fill="none" stroke="url(#a)" stroke-width="1.5"/>
+<style>text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect x="0.5" y="0.5" width="419" height="149" rx="14" fill="#0b0f14"/>
+<rect width="420" height="150" rx="14" fill="url(#r)"/>
+<rect x="0.5" y="0.5" width="419" height="149" rx="14" fill="none" stroke="url(#a)" stroke-width="1.5"/>
 <text x="24" y="37" style="font-size:17px;font-weight:700"><tspan fill="#7d8da1">~/</tspan><tspan fill="#ff6ac1">tatvam</tspan></text>
 <circle class="pulse" cx="355" cy="33" r="4" fill="#5af78e"/><text x="396" y="37" text-anchor="end" fill="#5af78e" style="font-size:12px">live</text>
 <path d="M24 52H396" stroke="#1f2a37"/>
-<text x="24" y="74" fill="#ff6ac1" style="font-size:13px">&gt; Spiritual reflection engine</text>
-<text x="24" y="98" fill="#e6edf3" fill-opacity="0.88" style="font-size:13px">A digital space for self-reflection,</text><text x="24" y="116" fill="#e6edf3" fill-opacity="0.88" style="font-size:13px">bridging Indian scriptures with</text><text x="24" y="134" fill="#e6edf3" fill-opacity="0.88" style="font-size:13px">conversational AI and voice.</text>
-<rect x="24" y="156" width="70" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="59" y="172" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">next.js</text><rect x="102" y="156" width="77" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="140" y="172" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">supabase</text><rect x="187" y="156" width="48" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="211" y="172" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">llms</text>
+<text x="24" y="78" fill="#e6edf3" style="font-size:14px">ai-powered spiritual reflection engine</text>
+<rect x="24" y="108" width="70" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="59" y="124" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">next.js</text><rect x="102" y="108" width="77" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="140" y="124" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">supabase</text><rect x="187" y="108" width="48" height="24" rx="12" fill="#ff6ac1" fill-opacity="0.10" stroke="#ff6ac1" stroke-opacity="0.55"/><text x="211" y="124" text-anchor="middle" fill="#ff6ac1" style="font-size:12px">llms</text>
 </svg>

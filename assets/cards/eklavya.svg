@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150" role="img" aria-label="eklavya: public transportation platform">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#57c7ff"/><stop offset="1" stop-color="#57c7ff" stop-opacity="0.15"/></linearGradient>
+<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#57c7ff" stop-opacity="0.16"/><stop offset="1" stop-color="#57c7ff" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}.pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect x="0.5" y="0.5" width="419" height="149" rx="14" fill="#0b0f14"/>
+<rect width="420" height="150" rx="14" fill="url(#r)"/>
+<rect x="0.5" y="0.5" width="419" height="149" rx="14" fill="none" stroke="url(#a)" stroke-width="1.5"/>
+<text x="24" y="37" style="font-size:17px;font-weight:700"><tspan fill="#7d8da1">~/</tspan><tspan fill="#57c7ff">eklavya</tspan></text>
+
+<path d="M24 52H396" stroke="#1f2a37"/>
+<text x="24" y="78" fill="#e6edf3" style="font-size:14px">public transportation platform</text>
+
+</svg>

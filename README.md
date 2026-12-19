@@ -20,12 +20,24 @@ devansh@bharat:~$ ls projects/
 
 <table>
 <tr>
-<td width="50%"><a href="https://tatvambot.vercel.app"><img src="assets/cards/tatvam.svg" alt="tatvam: spiritual reflection engine" width="100%" /></a></td>
-<td width="50%"><img src="assets/cards/ned.svg" alt="ned: personal AI operating system" width="100%" /></td>
+<td width="50%"><a href="https://tatvambot.vercel.app"><img src="assets/cards/tatvam.svg" alt="tatvam" width="100%" /></a></td>
+<td width="50%"><img src="assets/cards/ned.svg" alt="ned" width="100%" /></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/cards/beejmantra.svg" alt="beejmantra: AI for agriculture" width="100%" /></td>
-<td width="50%"><img src="assets/cards/finova.svg" alt="finova: business OS for MSMEs" width="100%" /></td>
+<td width="50%"><img src="assets/cards/beejmantra.svg" alt="beejmantra" width="100%" /></td>
+<td width="50%"><img src="assets/cards/finova.svg" alt="finova" width="100%" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cards/lifecraft.svg" alt="lifecraft" width="100%" /></td>
+<td width="50%"><img src="assets/cards/nep-excellence.svg" alt="nep excellence" width="100%" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cards/madat-ai.svg" alt="madat ai" width="100%" /></td>
+<td width="50%"><img src="assets/cards/stock-predictor.svg" alt="stock predictor" width="100%" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cards/devufy.svg" alt="devufy" width="100%" /></td>
+<td width="50%"><img src="assets/cards/eklavya.svg" alt="eklavya" width="100%" /></td>
 </tr>
 </table>
 

@@ -49,8 +49,8 @@ def nice_max(v):
         if v <= m * p: return m * p
 
 def render(d, user, placeholder=False):
-    W = 900
-    cols = [MINT]
+    W = 860
+    cols = [MINT, CY, MG, AMB, "#9aedfe", "#ff5c57"]
     rows = [("repos", d["repos"]), ("stars", d["stars"]), ("followers", d["followers"]),
             ("commits/yr", d["commits"]), ("contribs/yr", d["contribs"])]
     langs = sorted(d["langs"].items(), key=lambda kv: -kv[1])[:6]
@@ -62,11 +62,11 @@ def render(d, user, placeholder=False):
         frac = 0 if placeholder else min(v / nice_max(v), 1) if v else 0
         c = cols[i % len(cols)]
         val = "--" if placeholder else v
-        body.append(f'<text x="28" y="{y}" fill="{MINT}">{k.ljust(12)}</text>'
+        body.append(f'<text x="28" y="{y}" fill="{DIM}">{k.ljust(12)}</text>'
                     f'<rect x="150" y="{y - 12}" width="{bw}" height="14" rx="3" fill="{EDGE}"/>'
                     f'<rect class="g" style="animation-delay:{i * .1:.1f}s" x="150" y="{y - 12}" width="{max(frac * bw, 0):.0f}" height="14" rx="3" fill="{c}"/>'
                     f'<text x="{150 + bw + 14}" y="{y}" fill="{TX}">{val}</text>')
-    body.append(f'<text x="500" y="76" fill="{MINT}">top languages</text>')
+    body.append(f'<text x="500" y="76" fill="{DIM}">top languages</text>')
     if placeholder or not langs:
         body.append(f'<text x="500" y="104" fill="{DIM}">syncing with GitHub...</text>')
     for i, (k, v) in enumerate(langs):
@@ -80,14 +80,16 @@ def render(d, user, placeholder=False):
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     streak = "--" if placeholder else f'{d["streak"]}d'
     best = "--" if placeholder else f'{d["best"]}d'
-    foot = (f'<text x="28" y="294" xml:space="preserve"><tspan fill="{MINT}">streak  </tspan><tspan fill="{TX}">{streak}</tspan>'
-            f'<tspan fill="{MINT}">    longest  </tspan><tspan fill="{TX}">{best}</tspan></text>'
-            f'<text x="872" y="294" text-anchor="end" fill="{DIM}" style="font-size:12px">{"waiting for first sync" if placeholder else "synced " + now}</text>')
+    foot = (f'<text x="28" y="294" xml:space="preserve"><tspan fill="{DIM}">streak  </tspan><tspan fill="{MINT}">{streak}</tspan>'
+            f'<tspan fill="{DIM}">    longest  </tspan><tspan fill="{CY}">{best}</tspan></text>'
+            f'<text x="832" y="294" text-anchor="end" fill="{DIM}" style="font-size:12px">{"waiting for first sync" if placeholder else "synced " + now}</text>')
     H = 318
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub stats for {user}: repos, stars, followers, commits, streak and top languages">
+<defs>{GRAD}</defs>
 <style>text{{font-family:{FONT};font-size:15px}}{"".join(css)}</style>
-<rect width="{W}" height="{H}" rx="10" fill="{BG}"/>
-<text x="28" y="40" xml:space="preserve"><tspan fill="{MINT}">devansh@bharat</tspan><tspan fill="{DIM}">:</tspan><tspan fill="{MINT}">~</tspan><tspan fill="{DIM}">$ </tspan><tspan fill="{TX}">htop --github</tspan></text>
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="{BG}"/>
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" opacity="0.85"/>
+<text x="28" y="40" xml:space="preserve"><tspan fill="{MINT}">devansh@bharat</tspan><tspan fill="{DIM}">:</tspan><tspan fill="{CY}">~</tspan><tspan fill="{DIM}">$ </tspan><tspan fill="{TX}">htop --github</tspan></text>
 <path d="M28 54H{W - 28}" stroke="{EDGE}"/>
 {"".join(body)}
 <path d="M28 266H{W - 28}" stroke="{EDGE}"/>
